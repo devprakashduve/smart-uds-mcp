@@ -1,0 +1,25 @@
+{
+  "name": "smart-uds-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Smart UDS Atoms – a Next.js/TypeScript UI component library",
+  "type": "module",
+  "bin": {
+    "smart-uds-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
